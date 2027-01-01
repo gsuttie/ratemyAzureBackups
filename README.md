@@ -132,6 +132,14 @@ tests/RateMyAzureBackups.Tests    xUnit + bUnit
 tests/e2e                         Playwright walkthrough
 ```
 
+## 🎥 Watch on YouTube
+
+[![Testing Azure Zone Failures with Chaos Studio | Azure Greg](https://img.youtube.com/vi/-d5OVj9W0_0/hqdefault.jpg)](https://www.youtube.com/watch?v=-d5OVj9W0_0)
+
+This related Azure video on testing zone failures with Chaos Studio is useful background for resilience and recovery planning alongside backup health.
+
+[![Subscribe on YouTube](https://img.shields.io/badge/YouTube-Subscribe-red?logo=youtube)](https://www.youtube.com/@GregorSuttie?sub_confirmation=1) New Azure and GitHub videos every week.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
